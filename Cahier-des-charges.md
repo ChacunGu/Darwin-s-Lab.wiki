@@ -1,5 +1,3 @@
-# Darwin's Lab
-
 ## Contexte
 Projet développé en C# pour le cours .NET de troisième année, filière DLM à la HE-Arc.
 
